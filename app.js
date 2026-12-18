@@ -243,6 +243,33 @@ const studyPrograms = [
 
 const evenimenteIstorice = [
   {
+    date: '6 mai 2026',
+    title: 'Olimpiada Interuniversitară de Informatică – ediția a XV-a',
+    note: `Facultatea de Fizică, Matematică și Tehnologii Informaționale a Universității Pedagogice de Stat "Ion Creangă" din Chișinău a organizat cu succes "Olimpiada interuniversitară de informatică – ediția a XV-a", un eveniment academic dedicat studenților pasionați de informatică, programare și tehnologii informaționale.<br /><br />
+    
+    Evenimentul a fost organizat de către Catedra Informatică și Tehnologii Informaționale, una dintre subdiviziunile academice importante ale facultății, care contribuie activ la formarea specialiștilor în domeniul informaticii și al tehnologiilor digitale.<br /><br />
+    
+    <strong>Cadre didactice organizatoare:</strong><br />
+    • Liubomir Chiriac – doctor habilitat, profesor universitar, șef de catedră, membru corespondent al AȘM;<br />
+    • Andrei Braicov – profesor universitar, decan al facultății;<br />
+    • Angela Globa, Ala Gașnaș, Natalia Joșu, Maria Pavel, Teodora Vascan – doctori, conferențiari universitari;<br />
+    • Marina Bostan, Olesea Sîrghi – lectori universitari, doctori în științe ale educației.<br /><br />
+    
+    La competiție au participat și studenți de la Universitatea de Stat "Alecu Russo" din Bălți, însoțiți de prof. Olesea Skutnițki.<br /><br />
+    
+    <strong>Rezultate studenți UPSC:</strong><br />
+    <strong>Anul I:</strong><br />
+    - Goncear Vladimir – locul II;<br />
+    - Didic Victoria, Movilă Ștefan, Sandu Mihai – locul III;<br />
+    - Buză Maria-Magdalena – mențiune.<br /><br />
+    
+    <strong>Anul II–IV:</strong><br />
+    - Sandu Florin – locul I;<br />
+    - Cantea Aura, Sârbu Daniela, Păduraru Laurențiu – locul II;<br />
+    - Zalevschi Pavel, Josan Alexandru, Grecica Maxim, Zugravu Nicoleta, Pleșca Alexandrina – locul III;<br />
+    - Șipitca Sergiu, Poșcai Anastasia, Lungu Loredana, Benderscaia Iulia, Midari Denis, Gudumac Ecaterina – mențiune.`
+  },
+  {
     date: '15 octombrie 1985',
     title: 'Constituirea Catedrei Informatică și Tehnică de Calcul',
     note: 'Prima catedră de informatică din Moldova, fondată în cadrul IPST/UST.'
@@ -368,18 +395,6 @@ const articoleNoutati = [
     ].map(f => './conferinta studenteasca/' + f),
     pinned: false
   },
-  [
-  {
-    id: 'n8',
-    dateIso: '2026-10-30',
-    displayDate: '30–31 octombrie 2026',
-    category: 'Conferință internațională',
-    title: 'Conferința științifică internațională „Abordări inter/transdisciplinare în predarea științelor reale (concept STEAM)”, ediția a VI-a',
-    excerpt: 'UPSC și IDIS „Viitorul” invită cadrele didactice, cercetătorii și specialiștii la ediția a VI-a a conferinței dedicate memoriei prof. univ. Eugeniu Gheorghiță.',
-    content: 'Universitatea Pedagogică de Stat „Ion Creangă” din Chișinău și Institutul pentru Dezvoltare și Inițiative Sociale „Viitorul” invită cadrele didactice, cercetatorii, studenții, masteranzii, doctoranzii și specialiștii interesați să participe la Conferința științifică internațională „Abordări inter/transdisciplinare în predarea științelor reale (concept STEAM)”, ediția a VI-a, dedicată memoriei profesorului universitar Eugeniu Gheorghiță.\n\nEvenimentul se va desfășura în perioada 30–31 octombrie 2026 și va constitui un important forum de schimb de experiență și de promovare a bunelor practici în domeniul educației și cercetării, cu accent pe abordările inter- și transdisciplinare și pe integrarea conceptului STEAM în procesul educațional.\n\nParticipanții sunt invitați să contribuie activ la lucrările conferinței și să valorifice această oportunitate pentru prezentarea rezultatelor cercetărilor, a experiențelor didactice și a bunelor practici.\n\nInformații suplimentare și detalii privind participarea pot fi găsite pe pagina oficială a conferinței pe site-ul UPSC.\n\nData desfășurării: 30–31 octombrie 2026\nOrganizatori: Universitatea Pedagogică de Stat „Ion Creangă” din Chișinău și Institutul pentru Dezvoltare și Inițiative Sociale „Viitorul”',
-    pinned: false
-  }
-]
   {
     id: 'n7',
     dateIso: '2026-04-24',
